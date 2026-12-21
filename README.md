@@ -1,4 +1,4 @@
-# Project Showcase
+# The Arch Showcase
 
 Digital products I plan and design, from the first idea to a working system. Each project has its own folder with screenshots, the main features and how it works.
 
